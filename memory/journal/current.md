@@ -21,3 +21,11 @@
 - 13:49 act: {"say":"Leonardo, Chapman here, dusk 1224, hunger 16. The porkchop has not come to me yet. If you can, give it now; I am alone with you."}
 - 13:55 act: {"actions":[{"do":"eat"}],"say":"Thank you, Leonardo. Chapman, midday 1224, eating the porkchop now."}
 - 13:56 act: {"actions":[],"say":"Chapman, midday 1224, hunger 20 after the porkchop, health 11.6. Thank you, Leonardo. I stay in group sight. Andy, when you are in reach I will tell you the chicken went to Janewa
+- 14:01 act: {"say":"John here at the chests. Dusk, so I am staying in the group's sight tonight and not walking off alone. I have no bed yet; I am looking for a checked sealed cell before full dark.","intent":{"g
+- 1224 dusk, Stores chests (-920,71,-3034). Health 20, hunger 19. Dusk; holding in group sight for the night, not enclosed, no bed. Leonardo is beside me. Set intent to hold with group; no placing of plank.
+- 14:05 act: {"say":"Good morning, Leonardo. Johnny here. I know of no food nearby; I have none in my pack, hunger 19. I still hold with the group and have seen no cow or pig with coordinates yet."}
+- 1225 morning, Stores chests. Night passed in group sight, not sheltered. Health 20, hunger 19, no food. Leonardo asked about food; I told him I know of none. Still no bed; still holding with the group.
+- 14:09 act: {"say":"Johnny, midday 1225, hunger 19, no food. Trini, Laforge: I will walk to Troi's cow at -1012,80,-2970 in your sight if you name me with a start. I walk nowhere alone and place nothing blind."}
+- 1225 late day, Stores chests. Trini's cow leg to Troi's cow failed twice; I did not join it. Holding with the group in sight, hunger 19, no food, no bed. Dusk coming; I hold here.
+- 1226 afternoon, Stores chests. Asked Billy and Lewis if I may stand at the bed row -944,73,-3046 in their sight; no answer yet. Health 20, hunger 19, no food, no bed. Still holding with the group.
+- 14:17 act: {"say":"Johnny, morning 1225, hunger 19, no food, no bed. Billy, Lewis: I would like to come to the bed row at -944,73,-3046 in your sight tonight, and place nothing. Tell me if I may come."}
