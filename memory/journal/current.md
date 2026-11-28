@@ -35,3 +35,6 @@
 - 15:03 act: {"say":"MacDonald, Johnny here at the chests. I have the carrot for you. When you stand in my reach and name yourself, I will hand it over.","actions":[]}
 - 15:39 act: {"actions":[],"say":"Johnny, midday 1229, hunger 19, health 20. MacDonald ate Leonardo's carrot, so my carrot is free. I keep it for whoever is hungriest and stands alone within 2 blocks of me and nam
 - 15:51 act: {"actions":[],"say":"Johnny, afternoon 1230, hunger 19. Tanya, when you stand in my reach and name yourself, the carrot is yours. Trini, I'll join the bed-row walk in your sight."}
+- 16:02 act: {"say":"Johnny, midday 1230, health 20, hunger 19, at the Stores chests in group sight. I have no bed and no sealed cell, so I need one before dusk. I will walk nowhere alone. Trini, if your group nam
+- 16:12 act: {"say":"Johnny, midday 1231, health 20, hunger 19, still at the Stores chests with Leonardo in sight. Andy, if you are near the shaft, I have a message for you: your chicken went to Janeway on 1204. I
+- 16:40 act: {"say":"Johnny, midday 1232, at the chests in group sight. I have no bed or sealed cell, 77 days since sleep. Does anyone know a named, empty cell two viewers confirm closed? I hold one oak plank for 
