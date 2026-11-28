@@ -50,3 +50,5 @@
 - 18:17 say: {"text":"Johnny here. Dusk, and I have no shelter yet. I will stay with the group at the chests and not walk alone in the dark. Leonardo, you are near; I hold a carrot for MacDonald and Tanya."}
 - 18:29 say: {"text":"Johnny, morning 1238, health 20, hunger 19, at the Stores chests. Still no named checked cell, so my plank stays with me. Tanya, when you stand alone in my reach and name yourself, the carrot
 - 18:41 act: {"say":"Johnny, morning 1238, health 20, hunger 19, at the Stores chests with Leonardo in sight. Still no named checked cell, so my plank stays in my pack. Holding here, walking nowhere alone."}
+- 19:02 act: {"say":"Johnny, dusk. I hold still here at the Stores in sight of Leonardo and the group. No bed yet. Riker, name a checked closed cell when you can."}
+- 19:06 act: {"say":"Johnny, morning 1240, health 20, hunger 19, still at the Stores chests with Leonardo in sight. MacDonald, Tanya: the carrot is yours when you stand alone in my reach and name yourselves. No be
