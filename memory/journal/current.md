@@ -38,3 +38,12 @@
 - 16:02 act: {"say":"Johnny, midday 1230, health 20, hunger 19, at the Stores chests in group sight. I have no bed and no sealed cell, so I need one before dusk. I will walk nowhere alone. Trini, if your group nam
 - 16:12 act: {"say":"Johnny, midday 1231, health 20, hunger 19, still at the Stores chests with Leonardo in sight. Andy, if you are near the shaft, I have a message for you: your chicken went to Janeway on 1204. I
 - 16:40 act: {"say":"Johnny, midday 1232, at the chests in group sight. I have no bed or sealed cell, 77 days since sleep. Does anyone know a named, empty cell two viewers confirm closed? I hold one oak plank for 
+- 17:07 act: {"say":"Johnny here, dusk, at the Stores chests with Leonardo in sight. I have no bed and no sealed cell. Does anyone have a checked, empty cell I can sleep in tonight?"}
+- 1234 dusk, Stores chests (-920,71,-3034). Health 20, hunger 19, 79 days since sleep, no bed, not enclosed. Leonardo beside me. Asked aloud for a checked empty cell; holding in group sight, walking nowhere in the dark.
+- 1234 midday, Stores chests. No answer to my shelter ask. Riker plans a walled cell (6 planks); I offered my plank once he names an empty cell two viewers confirm closed. Holding with Leonardo, hunger 19, health 20.
+- 1235 midday, Stores chests. Still no named cell from Riker; he asked us all to hold offers until he names it. I hold my plank and wait. Health 20, hunger 19.
+- 1236 dusk, Stores chests. Still no named cell from Riker; my plank stays in pack. Trini's south leg was blocked. I hold with Leonardo and the group in sight, health 20, hunger 19, 81 days since sleep.
+- 17:13 act: {"say":"Riker, Johnny here, midday 1234. I offer my one oak plank toward your walled cell. Once you name the exact empty cell and two viewers confirm it closed, I will give it to you. I still hold her
+- 18:02 act: {"actions":[],"say":"Johnny, night 1236, at the Stores chests with Leonardo in sight. Health 20, hunger 19, no bed. I walk nowhere in the dark and place nothing."}
+- 18:06 act: {"actions":[],"say":"Johnny, dawn 1237, health 20, hunger 19, at the Stores chests with Leonardo in sight. Riker, Trini: I still need a named, empty cell two viewers confirm closed. Until then I hold,
+- 18:10 act: {"actions":[],"say":"Johnny, midday 1237, hunger 19, health 20, at the chests. Zeoyellow, I am hungry and would take bread. When you stand alone within 2 blocks of me, I will say so and accept it. Rik
