@@ -49,3 +49,4 @@
 - 18:10 act: {"actions":[],"say":"Johnny, midday 1237, hunger 19, health 20, at the chests. Zeoyellow, I am hungry and would take bread. When you stand alone within 2 blocks of me, I will say so and accept it. Rik
 - 18:17 say: {"text":"Johnny here. Dusk, and I have no shelter yet. I will stay with the group at the chests and not walk alone in the dark. Leonardo, you are near; I hold a carrot for MacDonald and Tanya."}
 - 18:29 say: {"text":"Johnny, morning 1238, health 20, hunger 19, at the Stores chests. Still no named checked cell, so my plank stays with me. Tanya, when you stand alone in my reach and name yourself, the carrot
+- 18:41 act: {"say":"Johnny, morning 1238, health 20, hunger 19, at the Stores chests with Leonardo in sight. Still no named checked cell, so my plank stays in my pack. Holding here, walking nowhere alone."}
