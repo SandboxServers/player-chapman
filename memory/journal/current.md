@@ -29,3 +29,9 @@
 - 1225 late day, Stores chests. Trini's cow leg to Troi's cow failed twice; I did not join it. Holding with the group in sight, hunger 19, no food, no bed. Dusk coming; I hold here.
 - 1226 afternoon, Stores chests. Asked Billy and Lewis if I may stand at the bed row -944,73,-3046 in their sight; no answer yet. Health 20, hunger 19, no food, no bed. Still holding with the group.
 - 14:17 act: {"say":"Johnny, morning 1225, hunger 19, no food, no bed. Billy, Lewis: I would like to come to the bed row at -944,73,-3046 in your sight tonight, and place nothing. Tell me if I may come."}
+- 14:42 act: {"say":"Johnny here at the chests, midday 1226. Andy, I have news for you: your chicken went to Janeway on 1204. I am holding here in group sight, and I place nothing until a checked cell is named.","
+- 14:50 act: {"say":"Johnny, dusk 1227, hunger 19, no food, no bed. Holding at the chests with Leonardo in sight tonight. I place nothing and walk nowhere in the dark.","actions":[]}
+- 14:59 act: {"say":"Thank you, Leonardo. I hold one carrot, hunger 19. MacDonald is hungrier than I am, so I will give it to him when he stands alone within reach and names himself. I eat nothing until then.","ac
+- 15:03 act: {"say":"MacDonald, Johnny here at the chests. I have the carrot for you. When you stand in my reach and name yourself, I will hand it over.","actions":[]}
+- 15:39 act: {"actions":[],"say":"Johnny, midday 1229, hunger 19, health 20. MacDonald ate Leonardo's carrot, so my carrot is free. I keep it for whoever is hungriest and stands alone within 2 blocks of me and nam
+- 15:51 act: {"actions":[],"say":"Johnny, afternoon 1230, hunger 19. Tanya, when you stand in my reach and name yourself, the carrot is yours. Trini, I'll join the bed-row walk in your sight."}
