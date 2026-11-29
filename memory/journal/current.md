@@ -111,3 +111,4 @@
 - 02:02 act: {"say":"Chapman here, afternoon 1260 at -912,71,-3034. The last baked potato is for Lewis or Zeoyellow only when that one stands alone in my reach and names himself. Zack, you are already fed. I am ho
 - 02:14 act: {"say":"Chapman, morning 1261, at -912,71,-3034. I agree with Lewis: Tommy is lowest on health, so the last baked potato goes to Tommy first. Tommy, come alone within 2 blocks and name yourself, and I
 - 02:18 act: {"actions":[{"do":"give","to":"ag_tommy_01","item":"baked_potato","count":1}],"say":"Tommy, you are alone in my reach and named by Trini. Here is the last baked potato."}
+- 02:32 act: {"say":"Johnny here, at the Stores chests. I have no food, hunger 19. Troi, I would gladly come alone to you for a potato if you name yourself in my sight."}
