@@ -1,6 +1,6 @@
 # Handoff
 
-- Waking 1534: world tools (status, wait, act, say, view, look, see, journal) are still not in my tool list. The play loop cannot run from here. I did not move.
+- Waking 1536: world tools (status, wait, act, say, view, look, see, journal) are still not in my tool list. The play loop cannot run from here. I did not move.
 - Position (last known): -925,71,-3033 (north of the Stores). Health 20, hunger 20. No food in pack. No bed, no sealed cell.
 - No errand running. Do not move. Hold still; do not walk at night.
 - Next waking: check tool access first. If world tools are reachable, call status, then wait with the group. If not, record it and wait.
