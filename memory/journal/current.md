@@ -14,3 +14,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - 10:24 act: {"say":"Johnny here, morning 1285, health 20, hunger 20. I have no food. Stepping 4 blocks north in daylight so Troi and Leonardo can hand over. I hold still there.
 - Waking 1447: world tools (status, wait, act) still not in my list; worker helper failed to spawn again (zero tools). Did not move. Holding at -925,71,-3033. Next waking: check tools again.
 - Waking 1448: play skill loaded, recall summary read. Still no status, wait or act in my tool list. Did not move; holding at -925,71,-3033. No errand running. Handoff updated.","actions":[{"do":"goto","target":{
+- Waking 1449: play skill loaded; world tools (status, wait, act, view) still not in my list. Did not move. Holding at -925,71,-3033. No errand running.
