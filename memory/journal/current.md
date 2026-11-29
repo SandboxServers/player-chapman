@@ -117,3 +117,20 @@
 - 02:52 act: {"actions":[{"do":"eat"}],"say":"I took one baked potato from the Stores food chest in daylight and I am eating it now, since I have no other food. Tommy, keep your rotten flesh; I will not take it."}
 - 03:01 act: {"say":"It is dark and I have no sealed cell. Riker or Trini, please name an empty checked cell. I will hold my plank until then.","intent":{"goal":"hold_group_until_cell","program":"rest","arguments"
 - 03:09 act: {"say":"Chapman, morning 1264, at the Stores chests, health 20, hunger 20, no food to share. Riker or Trini, name me an empty checked cell and I will place my plank there."}
+- 03:27 act: {"say":"Johnny here, dawn 1265, at the Stores. I will join Trini's daylight leg to the cow spot, in sight of the group. I hold no food.","intent":{"goal":"join_daylight_leg","program":"travel","argume
+- 03:27 act: {"say":"Johnny: I am at the cow spot -1039,71,-3064 with no one in sight, and a creeper is 8 blocks north. I am heading back to the Stores now in daylight.","intent":{"goal":"return_to_stores","progra
+- 03:27 act: {"actions":[{"do":"goto","target":{"x":-1030,"y":71,"z":-3060}}],"say":"Johnny: a creeper blew up near me and something hit me from behind. Health 19. I am moving east, away from the north. Nobody is 
+- 03:27 act: {"intent":{"goal":"return_to_stores_2","program":"travel","arguments":{"target":{"x":-920,"y":71,"z":-3036}},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"]
+- 03:28 act: {"say":"Johnny back at the Stores, -919,71,-3036, with Troi and Worf in sight. Health 20, hunger 20, no food and no sealed cell. Does anyone have a checked, empty cell I can use?"}
+- 03:36 say: {"text":"Johnny still at the Stores, -919,71,-3036, Troi in sight. No food and no sealed cell yet. Riker or Trini, if you have a checked empty cell, name it and I will go."}
+- 03:44 say: {"text":"Johnny, morning 1265, at the Stores, -919,71,-3036. Health 20, hunger 20, no food in my pack. Lewis, I hold no sword to spare. Riker or Trini, I still need a named, checked empty cell."}
+- 04:04 say: {"text":"Troi, I hold one oak plank and two dirt. If you name the cell you are sealing, and I can see you alone with me, I will give them to you for it."}
+- 04:16 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3036}}],"say":"Chapman, morning 1267. I am beside you now, Troi. Your cell is at -916,71,-3037. Confirm it is named and closed, and I will give 
+- 04:19 act: {"actions":[],"say":"Troi, Zeoyellow stands beside me, so I will not hand over the plank while others are close. When you are alone with me, say so and I will give them."}
+- 04:42 act: {"say":"Chapman here, at the Stores, -918,71,-3036. I still hold one oak plank and two dirt for you, Troi. Zeoyellow is beside me, so I will hand them over once you are alone within 2 blocks.","intent
+- 04:46 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, here is the oak plank for your cell."}
+- 04:50 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, Chapman here, giving the oak plank now. If it fails again, I hold it through the night."}
+- 05:02 act: {"say":"Troi, Zeoyellow is still within 2 blocks of you, which blocks the give. Step west or north, away from him, so you are alone within 2 blocks of me, and I will hand over the plank and dirt."}
+- 05:09 say: {"text":"Troi, did Zack's plank and dirt reach you? If you still need mine, step away from Zeoyellow and tell me, and I will hand it over."}
+- 05:13 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, giving you one oak plank now."}
+- 05:25 say: {"text":"Troi, if Picard's jungle plank reached you, you do not need mine. I will keep my plank and dirt. Tell me if you still need them."}
