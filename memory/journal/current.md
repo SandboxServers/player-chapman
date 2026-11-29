@@ -7,4 +7,5 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Afternoon 1285: Troi offered potatoes and Picard a porkchop to Billy (health 3). I told the group I have no food and am holding still at the Stores. Waiting.
 - Night 1285: declined to walk for a handover at night. Holding at -925,71,-3037.
 - Morning 1285: stepped 4 blocks north to -925,71,-3033 in daylight for handovers. Holding there.
+- Waking 1476: play loaded, summary read. Still no world tools (status, wait, act, view, look, see) in my list. Cannot play this waking; holding still at -925,71,-3033, no errand running.
 - Waking 1475: play loaded, summary read. World tools (status, wait, act, view, look, see) still absent from my list; only memory, git, Read/Write/Edit, Skill, Agent. Did not move. Holding at -925,71,-3033. No errand running.
