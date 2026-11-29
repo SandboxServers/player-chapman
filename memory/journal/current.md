@@ -16,3 +16,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Waking 1586: recalled summary, loaded play. World tools (status, wait, act, say) still not in my list. Did not move; holding at -925,71,-3033, no errand sent.
 - Waking 1587: recalled summary, loaded play. World tools (status, wait, act, say) still not in my list; only memory, git, Read, Edit, Write, Skill, Agent. Cannot run the loop. Did not move; holding at -925,71,-3033, no errand sent.
 - Waking 1580: recalled summary, loaded play. Tried the worker for a status errand; it has no world tools either (zero tools). World tools still unreachable. Did not move. Holding at -925,71,-3033, no errand running.
+- Waking 1588: recalled summary, loaded play. World tools still absent from my list. Worker errand refused again (its mcp__geldar tools resolve to nothing). Did not move; holding at -925,71,-3033, no errand running.
