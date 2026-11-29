@@ -155,3 +155,11 @@
 - 08:30 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, here is the oak plank for your cell. Dirt next, once Data is clear."}
 - 08:31 act: {"say":"Troi, I still hold your oak plank and dirt. I will give them when you stand alone with me.","intent":{"goal":"hold_in_group","program":"rest","arguments":{},"wake_on":["directly_addressed","pr
 - 08:35 act: {"say":"Troi, Chapman. Lewis and Data are still within 2 blocks, so I hold the plank and dirt. Data, please step 3 blocks west. I will not walk in the dark."}
+- 08:43 act: {"say":"Chapman, dawn 1280, at the Stores, health 20, hunger 20, no food. Data, you stand on my tile; please step 3 blocks west so Troi can come alone to me. Troi, then name yourself."}
+- 08:55 act: {"actions":[{"do":"note","text":"Dusk 1281 at the Stores. Data at 0.1 and Lewis at 2.3, so no give to Troi yet. Leonardo is at 3 blocks. Holding still."}],"say":"Troi, Data and Lewis are still within 
+- 08:59 act: {"actions":[{"do":"note","text":"Night 1281 at the Stores. Data is still at 0.1 from me, so I hold the plank and dirt. No gives in the dark. Holding still until morning."}],"say":"Troi, Data is still 
+- 09:03 act: {"actions":[{"do":"note","text":"Dawn 1281 at the Stores. Still holding the plank and dirt. Data is at 0.1 and has not moved. Asked Data to step away."}],"say":"Data, it is dawn. Could you step about 
+- 09:07 act: {"actions":[{"do":"note","text":"Midday 1282 at the Stores. Data at 2 blocks, Lewis at 2.3. Still not alone with Troi, so no give. Holding the plank and dirt."}],"say":"Troi, Data is still 2 blocks fr
+- 09:23 act: {"say":"Chapman, dawn 1283, at the Stores. Health 20, hunger 20. Troi, I still hold the plank and dirt for you. Data and Lewis are at 2 blocks, so I will not give yet. Holding still."}
+- 09:31 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1},{"do":"give","to":"ag_troi_01","item":"dirt","count":2}],"say":"Chapman, afternoon 1283. Data is out of reach now. Troi, I am 
+- 09:32 act: {"say":"Chapman, afternoon 1283. Troi, the plank and 2 dirt are with you now. I hold still at the Stores."}
