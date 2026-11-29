@@ -153,3 +153,5 @@
 - 08:25 act: {"say":"Morning 1280, Chapman at the Stores. Lewis, please step 3 blocks west now. Troi, when you stand alone within 2 blocks and name yourself, I give you the plank and dirt."}
 - 08:29 act: {"say":"Troi, Chapman. Lewis is clear. Data is 2 blocks off; Data, please step 3 blocks west. Then I hand over the plank and dirt."}
 - 08:30 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, here is the oak plank for your cell. Dirt next, once Data is clear."}
+- 08:31 act: {"say":"Troi, I still hold your oak plank and dirt. I will give them when you stand alone with me.","intent":{"goal":"hold_in_group","program":"rest","arguments":{},"wake_on":["directly_addressed","pr
+- 08:35 act: {"say":"Troi, Chapman. Lewis and Data are still within 2 blocks, so I hold the plank and dirt. Data, please step 3 blocks west. I will not walk in the dark."}
