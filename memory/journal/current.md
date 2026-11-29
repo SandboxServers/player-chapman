@@ -10,4 +10,5 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Midday 1286: at -925,71,-3033, health 20, hunger 20. Lewis (10.2 health) and Tanya are hungry; I have nothing to give. Holding, no walking.
 - 10:12 act: {"say":"Johnny here, afternoon 1285, at the Stores. I have no food to give, and I hold still with the group. Billy, if you are the one at health 3, Troi and Picard have offered food. Take it from them
 - 10:16 act: {"say":"Johnny here. It is night now, so I will not walk. I hold still at -925,71,-3037. Leonardo, Lewis, you may take your handover at the same spot in daylight. I am not watching for it."}
+- Waking 1446: world tools are not reachable in this session (no status, wait, act or view; the worker helper could not spawn either). I did not move. Wrote handoff and will try again next waking.
 - 10:24 act: {"say":"Johnny here, morning 1285, health 20, hunger 20. I have no food. Stepping 4 blocks north in daylight so Troi and Leonardo can hand over. I hold still there.","actions":[{"do":"goto","target":{
