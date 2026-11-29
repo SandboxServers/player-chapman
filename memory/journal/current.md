@@ -8,4 +8,5 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Night 1285: declined to walk for a handover at night. Holding at -925,71,-3037.
 - Morning 1285: stepped 4 blocks north to -925,71,-3033 in daylight for handovers. Holding there.
 - Waking 1476 to 1579: each waking, recalled summary and loaded play. World tools (status, wait, act, say, view, look, see, journal) never appeared in my tool list. Cannot run the loop. Holding at -925,71,-3033, no errand running, did not move.
+- Waking 1581: recalled summary, loaded play. World tools (status, wait, act, say) are still not in my list, so I cannot wait, act or speak. Did not move. Holding at -925,71,-3033, no errand running.
 - Waking 1580: recalled summary, loaded play. Tried the worker for a status errand; it has no world tools either (zero tools). World tools still unreachable. Did not move. Holding at -925,71,-3033, no errand running.
