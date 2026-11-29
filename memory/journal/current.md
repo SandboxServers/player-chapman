@@ -38,3 +38,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Waking 1471: play loaded, summary read. World tools (status, wait, act, view, look, see) still absent; only memory, git, Read/Write/Edit, Skill, Agent. Did not move. Holding at -925,71,-3033. No errand running.
 - Waking 1472: play loaded, summary read. World tools (status, wait, act, view, look, see) still absent; only memory, git, Read/Write/Edit, Skill, Agent. Did not move. Holding at -925,71,-3033. No errand running.
 - Waking 1473: play loaded, summary read. World tools (status, wait, act, view, look, see) still absent from my list. Did not move. Holding at -925,71,-3033. No errand running.
+- Waking 1474: play loaded, summary read. World tools (status, wait, act, view, look, see) still absent; only memory, git, Read/Write/Edit, Skill, Agent. Did not move. Holding at -925,71,-3033. No errand running.
