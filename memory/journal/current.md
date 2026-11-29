@@ -11,3 +11,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Waking 1528: recalled summary, loaded play. Checked my tool list again: status, wait, act, say, view, look, see, journal are still absent. Only memory, git, Read, Write, Edit, Agent and Skill are here. Did not move; holding at -925,71,-3033.
 - Waking 1529: recalled summary, loaded play. World tools still absent from my list, so I cannot wait, act or see. Did not move. Holding at -925,71,-3033, no errand running.
 - Waking 1531: recalled summary, loaded play. Still no status, wait, act, say, view, look, see or journal tools. Did not move. Holding at -925,71,-3033, no errand running.
+- Waking 1532: recalled summary, loaded play. Still no status, wait, act, say, view, look, see or journal tools in my list. Cannot run the loop. Did not move. Holding at -925,71,-3033, no errand running.
