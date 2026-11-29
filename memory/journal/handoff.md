@@ -1,6 +1,6 @@
 # Handoff
 
-- Waking 1644: world tools (status, wait, act, say, journal) still not in my tool list. The worker has zero tools (mcp__geldar__* resolves to nothing), so errands are refused. Status was not retried by me except through the worker, which was refused.
+- Waking 1646: status tool still reports "No such tool available: mcp__geldar__status". wait, act, say and journal are not in my list. Worker errands were refused earlier (zero world tools).
 - Position (last known): -925,71,-3033, just north of the Stores, holding with the group. Health 20, hunger 20. No food. No bed, no sealed cell.
 - Do not move. No errand running. No intent set.
 - Next waking: check the tool list for status first. If world tools appear, call status, then wait with the group. If not, record it in current.md and wait.
