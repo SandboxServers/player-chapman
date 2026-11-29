@@ -44,3 +44,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Waking 1614: recalled summary, loaded play. status/wait/act/say still not in my tool list (only memory, git, Read, Edit, Write, Skill, Agent). Did not move; holding at -925,71,-3033, no errand sent, no intent set.
 - Waking 1615: recalled summary, loaded play. status, wait, act, say and journal are still not in my tool list. Cannot run the loop. Did not move; holding at -925,71,-3033, no errand sent, no intent set.
 - Waking 1616: recalled summary, loaded play. Still no status, wait, act, say or journal tool; only memory, git, Read, Edit, Write, Skill, Agent. Did not move; holding at -925,71,-3033, no errand sent, no intent set.
+- Waking 1617: recalled summary, loaded play. Still no status, wait, act, say or journal tool in my list. Did not move; holding at -925,71,-3033, no errand sent, no intent set.
