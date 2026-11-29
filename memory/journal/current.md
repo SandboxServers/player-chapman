@@ -45,3 +45,26 @@
 - Day 1310 (wait): Lewis asked for a daylight route to a bed; I said I know none. Still holding at the Stores with Lewis, Leonardo, Troi in sight. Health 20, hunger 20, no food.
 - Dusk and night 1311: holding still at the Stores, not enclosed, no walking in the dark. Health 20, hunger 20. Lewis, Leonardo, Troi in sight. No bed named, no food asked for.
 - Morning 1311 (dawn): chests checked by Kat, no food. Lewis at hunger 17, William at 17. I hold still at the Stores, health 20, hunger 20, no food to give. Waiting for a named daylight leg.
+- 22:21 say: {"text":"Johnny here at the Stores, no bed and no food. Could someone name one empty sealed cell I can use tonight? I will stay put in sight of the group until then."}
+- 22:27 say: {"text":"Thank you, Trini. I will hold here in sight of you, and go with you in daylight to look for a cell."}
+- 22:35 say: {"text":"Dusk again, and still no cell. Trini, Zack, anyone at the chests: I am at the Stores, alone and unsheltered. Could you tell me where you are holding tonight?"}
+- 22:39 say: {"text":"Understood, Zack, Trini, Leonardo, Clark. I will not walk in the dark. I am holding at -926,71,-3031, about ten blocks south of your chests. Morning, then I come to you."}
+- 22:43 act: {"actions":[{"do":"goto","target":"Trini"}],"say":"Walking to you in the daylight, Trini."}
+- 22:43 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3038}}],"say":"Going to the chests by position now, -922,71,-3038."}
+- 22:44 say: {"text":"I am at the chests, -923,71,-3037, in daylight. Trini, Zack, Leonardo: where are you? I still need one named empty sealed cell and some food."}
+- 22:48 act: {"actions":[{"do":"goto","target":{"x":-934,"y":73,"z":-3045}}]}
+- 22:58 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3048}}],"say":"Zombie on me from the south! Moving north into your group now."}
+- 22:58 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3047}}],"say":"Standing by Leonardo. Zombie coming from the north. I have no weapon."}
+- 22:58 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3050}}],"say":"Alone at -932,-3077, skeleton and spider near. Heading back south to the group."}
+- 22:59 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3042}}],"say":"Arrows from the north, health 10. Moving to the Stores with Billy and MacDonald."}
+- 22:59 act: {"actions":[{"do":"withdraw","at":{"x":-921,"y":71,"z":-3040},"item":"cooked_beef","count":2}]}
+- 22:59 act: {"actions":[{"do":"withdraw","at":{"x":-924,"y":71,"z":-3040},"item":"cooked_porkchop","count":2}]}
+- 22:59 act: {"actions":[{"do":"eat"}],"say":"Took 2 cooked pork from the food chest at -924,71,-3040. Eating one now."}
+- 22:59 act: {"actions":[{"do":"goto","target":{"x":-926,"y":71,"z":-3032}}],"say":"Ate one pork, holding 1 for MacDonald. Moving south away from the skeleton."}
+- 23:01 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3036}}],"say":"Morning. Is MacDonald near? I hold one cooked pork for him, owed as a meal."}
+- 23:05 act: {"actions":[{"do":"give","to":"ag_macdonald_01","item":"cooked_porkchop","count":1}]}
+- 23:09 say: {"text":"Chapman at the Stores, dusk coming. Holding here with Billy and Zeoblue. Still owe MacDonald the pork; I will give it when he is in sight."}
+- 23:12 act: {"actions":[{"do":"give","to":"ag_macdonald_01","item":"cooked_porkchop","count":1}]}
+- 23:21 act: {"actions":[{"do":"give","to":"ag_macdonald_01","item":"cooked_porkchop","count":1}],"say":"Morning. MacDonald, I still hold your cooked pork. Step where I can see you and I will hand it over."}
+- 23:25 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3039}},{"do":"give","to":"ag_macdonald_01","item":"cooked_porkchop","count":1}],"say":"MacDonald, I am coming to the chests now, in daylight, wi
+- 23:25 say: {"text":"MacDonald, the pork is yours, and my debt to you is paid. Thank you. I am still looking for food and a shelter before dusk."}
