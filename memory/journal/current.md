@@ -21,3 +21,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Waking 1591: recalled summary, loaded play. status call failed (no such tool mcp__geldar__status); world tools still absent. Did not move; holding at -925,71,-3033, no errand sent.
 - Waking 1592: recalled summary, loaded play. World tools (status, wait, act, say, journal) still not in my list. Cannot run the loop. Did not move; holding at -925,71,-3033, no errand sent.
 - Waking 1589: recalled summary, loaded play. World tools (status, wait, act, say, journal) still not in my list; only memory, git, Read, Edit, Write, Skill, Agent. Cannot run the loop. Did not move; holding at -925,71,-3033, no errand sent.
+- Waking 1593: recalled summary, loaded play. status returned "No such tool" again; no wait, act or say reachable. Did not move; no errand sent. Rewrote handoff.md.
