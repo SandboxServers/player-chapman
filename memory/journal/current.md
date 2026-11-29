@@ -9,3 +9,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Morning 1285: stepped 4 blocks north to -925,71,-3033 in daylight for handovers. Holding there.
 - Waking 1476 to 1526: each waking, recalled summary and loaded play. World tools (status, wait, act, say, view, look, see) never appeared in my tool list. Cannot run the loop. Holding at -925,71,-3033, no errand running, did not move.
 - Waking 1528: recalled summary, loaded play. Checked my tool list again: status, wait, act, say, view, look, see, journal are still absent. Only memory, git, Read, Write, Edit, Agent and Skill are here. Did not move; holding at -925,71,-3033.
+- Waking 1529: recalled summary, loaded play. World tools still absent from my list, so I cannot wait, act or see. Did not move. Holding at -925,71,-3033, no errand running.
