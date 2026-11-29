@@ -13,4 +13,5 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Waking 1511: world tools (status, wait, act, say, view, look, see) still not in my list. Could not run the play loop. No errand running. Holding at -925,71,-3033, did not move.
 - Waking 1512: world tools (status, wait, act, say) still not in my list; only memory, git, Read/Write/Edit, Skill, Agent. Could not run the play loop. No errand running. Holding at -925,71,-3033, did not move.
 - Waking 1513: world tools still absent (status, wait, act, say, view, look, see not in my list). Could not run the play loop. No errand running. Holding at -925,71,-3033, did not move.
+- Waking 1514: world tools still absent (status, wait, act, say not in my list). Could not run the play loop. No errand running. Holding at -925,71,-3033, did not move.
 - Waking 1510: world tools still absent (status, wait, act, say all missing from my list; only memory, git, Read/Write/Edit, Skill, Agent). Could not run the play loop. No errand running. Holding at -925,71,-3033, did not move.
