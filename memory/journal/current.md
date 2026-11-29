@@ -112,3 +112,8 @@
 - 02:14 act: {"say":"Chapman, morning 1261, at -912,71,-3034. I agree with Lewis: Tommy is lowest on health, so the last baked potato goes to Tommy first. Tommy, come alone within 2 blocks and name yourself, and I
 - 02:18 act: {"actions":[{"do":"give","to":"ag_tommy_01","item":"baked_potato","count":1}],"say":"Tommy, you are alone in my reach and named by Trini. Here is the last baked potato."}
 - 02:32 act: {"say":"Johnny here, at the Stores chests. I have no food, hunger 19. Troi, I would gladly come alone to you for a potato if you name yourself in my sight."}
+- 02:52 say: {"text":"Johnny here, midday 1263. Hunger 19 and I hold no food. Tommy, Worf, Zack, Data: is anyone holding food? I will hold with the group and not walk alone."}
+- 02:52 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3038}},{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"baked_potato","count":1}],"say":"Johnny, midday 1263. Going to the Stores food 
+- 02:52 act: {"actions":[{"do":"eat"}],"say":"I took one baked potato from the Stores food chest in daylight and I am eating it now, since I have no other food. Tommy, keep your rotten flesh; I will not take it."}
+- 03:01 act: {"say":"It is dark and I have no sealed cell. Riker or Trini, please name an empty checked cell. I will hold my plank until then.","intent":{"goal":"hold_group_until_cell","program":"rest","arguments"
+- 03:09 act: {"say":"Chapman, morning 1264, at the Stores chests, health 20, hunger 20, no food to share. Riker or Trini, name me an empty checked cell and I will place my plank there."}
