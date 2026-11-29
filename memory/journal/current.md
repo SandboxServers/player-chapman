@@ -13,3 +13,7 @@
 - Dusk 1310: still at the Stores with Lewis and Leonardo in sight. Health 20, hunger 20. Troi is at health 2 with no food; I have none to give. Holding still through the night.
 - Morning 1311 (night 1310 ended): Troi beside Leonardo for his rotten flesh. Not mine to give. I hold still with Lewis and Leonardo in sight. Health 20, hunger 20.
 - 18:09 act: {"say":"Johnny here, at the Stores, morning 1309, health 20, hunger 20, no food. Still no bed. Could anyone name an empty sealed cell and two viewers to check it? I will walk only in sight of the grou
+- 18:45 act: {"actions":[],"say":"Johnny here, at the Stores. Lewis, I know no daylight route to a bed either. I hold still here with you and Leonardo in sight, and I have no food to share."}
+- Day 1310 (wait): Lewis asked for a daylight route to a bed; I said I know none. Still holding at the Stores with Lewis, Leonardo, Troi in sight. Health 20, hunger 20, no food.
+- Dusk and night 1311: holding still at the Stores, not enclosed, no walking in the dark. Health 20, hunger 20. Lewis, Leonardo, Troi in sight. No bed named, no food asked for.
+- Morning 1311 (dawn): chests checked by Kat, no food. Lewis at hunger 17, William at 17. I hold still at the Stores, health 20, hunger 20, no food to give. Waiting for a named daylight leg.
