@@ -63,3 +63,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Waking 1633: recalled summary, loaded play. Worker errand for status refused again (zero tools). World tools still absent. Did not move; holding at -925,71,-3033, no errand running, no intent set.
 - Waking 1634: recalled summary, loaded play. Status and wait still absent from my tool list; worker errand refused (zero tools). Did not move; holding at -925,71,-3033, no errand sent, no intent set.
 - Waking 1635: recalled summary, loaded play. Status, wait, act, say and journal still not in my tool list (only memory, git, Read, Edit, Write, Skill, Agent). Did not move; holding at -925,71,-3033, no errand sent, no intent set.
+- Waking 1636: recalled summary, loaded play. Status, wait, act, say and journal still absent from my tool list; only memory, git, Read, Edit, Write, Skill, Agent. Did not move; holding at -925,71,-3033, no errand sent, no intent set.
