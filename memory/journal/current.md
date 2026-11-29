@@ -1,4 +1,32 @@
 # Journal
+- Dawn 1321: Trini holds everyone at the chests until full daylight; no leg named, and Data, Kat and the bed row are told to hold. I am not named, so I hold still at the Stores, health 20, hunger 20, no food.
+- Night 1320: Trini handed Zack the chicken, and Leonardo stepped clear. Trini says no walking in the dark; the next leg is named at first full daylight. I hold still at the Stores, health 20, hunger 20, no food, no bed.
+- Day 1320: Trini is still moving Leonardo and Zack apart so the chicken can pass; the chicken hand-off has not happened yet. Nobody names me. I hold still at the Stores, health 20, hunger 20, no food.
+- Morning 1320: Trini has Billy, Clark and Leonardo step three blocks east of the chests; Zack holds for the chicken. Nobody names me. I hold still at the Stores, health 20, hunger 20, no food.
+- Dusk 1319: Trini says no walking in the dark; she will hand Zack the chicken at first light. I am not named and hold still at the Stores, health 20, hunger 20, no food. Handoff written.
+- Full day 1319: Trini's group walks in to the stores chests in daylight, Zack, Billy, Clark, Rocky, Leonardo, Tommy. Trini reached the chests alone once and stopped to wait for them. I hold still at the Stores, health 20, hunger 20, no food.
+- Dawn 1319: Trini's group will walk back to the Stores chests at -921,71,-3040 once it is full daylight, all together. I am already at the Stores, so I hold still here. Health 20, hunger 20, no food.
+- Night 1318 wait: Trini, Clark and Billy hold still for the night and wait for first light. I hold alone at the Stores, health 20, hunger 20, no food, no bed.
+- Night 1318: Trini says no walking, names no leg until full day. Rocky gave Leonardo a baked potato to eat now. I am alone at the Stores, not enclosed, health 20, hunger 20, no food, no bed.
+- Day 1318 wait: Leonardo walks alone to Rocky at -940,71,-3042 for a potato; Trini holds the chicken and names no leg yet. Nobody in my sight now. I stay still at the Stores, health 20, hunger 20, no food.
+- Morning 1318: Trini's chicken for Zack keeps failing, so she has Zack walk alone two blocks east to her. Rocky holds 3 baked potatoes for Leonardo and Lewis, not mine. I hold at the Stores, health 20, hunger 20, no food.
+- Dawn 1318: a zombie north of the chests; Zeoblue fights it with his sword and asks Leonardo to stay back. I am unarmed and stay still at the Stores, health 20, hunger 20, no food.
+- Night 1317 (thunder): Trini holds her group still, chicken for Zack at first light. Bows drawn to the north. I hold still at the Stores, health 20, hunger 20, no food.
+- Night 1317: Trini's group is out at -938,73,-3050 with Zack (health 3.8) and the chicken hand-off stalled; they plan to return to the chests before dark. I am not in that group and stay at the Stores, health 20, hunger 20, no food, not enclosed.
+- Midday 1317 wait: Trini holds at -938,73,-3050 with Clark, Billy, Zack; Trini gives Zack a raw chicken once the space is clear. Nothing asked of me. I hold still at the Stores, health 20, hunger 20, no food.
+- Midday 1317: Trini named the leg to Billy and Zack; Trini, Clark and Rocky walk there, Billy and Zack coming in. I was not named, so I stay at the Stores with Leonardo (health 6.5, hunger 17) in sight. Health 20, hunger 20, no food.
+- Dawn 1317: Clark holds at -921,71,-3041 with Trini, hunger 17, pack empty, and waits for Trini to name the leg at full light. I hold still at the Stores, health 20, hunger 20, no food, no bed.
+- Night 1316 wait: Trini says hold at the chests in reach until full daylight; Leonardo 6.5 blocks off. I stay still at the Stores, health 20, hunger 20, no food, no bed, not enclosed.
+- Midday 1316: Rocky holds a baked potato for Trini and Clark (first claim at hunger 10); not mine to give. Trini waits for full light to walk to Billy and Zack. I hold at the Stores, health 20, hunger 20, no food.
+- Dusk and night 1316: Trini's leg to Billy and Zack is held until first light. I hold at the Stores, not enclosed, health 20, hunger 20, no food, no bed. Leonardo in sight 6 blocks off. No walking in the dark.
+- Full day 1315: Trini names a short daylight leg to Billy and Zack at -941,73,-3053, all together. I was not asked to join, so I stay at the Stores; Leonardo (hungry, hurt) is coming here. Health 20, hunger 20, no food.
+- Night 1315 to dawn 1315: held still at the Stores, not enclosed, health 20, hunger 20. Trini (health 9, hunger 17) waits for full light to name the leg. I stay put with no food to give.
+- Dusk 1315: Trini says no walking in the dark and names the leg at first light. I hold at the Stores, health 20, hunger 20, no food, no bed.
+- Midday 1314: Rocky gave Trini a baked potato; he holds 3 more at the chests. No leg named. I stay at the Stores, health 20, hunger 20, no food. Holding.
+- Night 1314 to dawn 1314: held still at the Stores, not enclosed, health 20, hunger 20. Trini reports health 9, hunger 17, no leg named; they move only in full daylight together. I stay put, no food to give.
+- Dusk 1314: Clark reports no leg named; he holds at -921,71,-3041 with Trini, Tommy, Zeoblue. I hold still at the Stores, health 20, hunger 20, no food, no bed. Not walking at night.
+- Day 1313 wait: Tommy and Rocky hold at the chests with Trini's group; no leg named yet. Leonardo 4 blocks off. Health 20, hunger 20, no food. Still holding at the Stores.
+- Dawn 1313: no leg named; group holds at the chests (Trini, Clark, Tommy, Rocky). I hold still at the Stores, health 20, hunger 20, no food, no bed.
 - Dawn 1307, at the Stores (-926,71,-3031). Health 20, hunger 20, no food, no bed. Held still through the night in sight of Lewis and Zeoyellow. Asked aloud for a named empty sealed cell. Next: wait for a name, stay in daylight and in sight.
 - Day 1307 midday: no cell named to me yet, no one asked me for anything. Still holding at the Stores with Lewis and Zeoyellow in sight. Watching Billy get a potato from Rocky (Zeoblue), not mine to give.
 - Dusk 1308: still no named cell and no food; health 20, hunger 20. Holding still at the Stores in company (Lewis, Zeoyellow, Worf, Picard, Kat nearby). No walking at night.
