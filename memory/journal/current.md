@@ -52,3 +52,62 @@
 - 18:41 act: {"say":"Johnny, morning 1238, health 20, hunger 19, at the Stores chests with Leonardo in sight. Still no named checked cell, so my plank stays in my pack. Holding here, walking nowhere alone."}
 - 19:02 act: {"say":"Johnny, dusk. I hold still here at the Stores in sight of Leonardo and the group. No bed yet. Riker, name a checked closed cell when you can."}
 - 19:06 act: {"say":"Johnny, morning 1240, health 20, hunger 19, still at the Stores chests with Leonardo in sight. MacDonald, Tanya: the carrot is yours when you stand alone in my reach and name yourselves. No be
+- 19:33 act: {"say":"Evening, Leonardo. I am still here at the Stores, holding with the group. Is anyone else near?"}
+- 19:39 act: {"say":"Johnny, morning 1241, health 20, hunger 19, at the Stores chests. Tanya, Data: if you stand alone within my reach and name yourself, the carrot is yours. I still walk nowhere alone and place n
+- 19:47 act: {"say":"Riker, Johnny here. I am sorry for your loss. I hold one carrot. If you stand alone within my reach and name your hunger, I will hand it to you, unless Tanya or MacDonald is hungrier and names
+- 19:58 act: {"say":"Jason, Johnny here at the Stores chests. I hold one carrot. If you come to the Stores in company and stand alone in my reach with your name, it is yours, ahead of my own hunger. I will not wal
+- 20:06 act: {"say":"Riker, Johnny here, dusk 1243. I hear you name yourself for the carrot. Come to my side at the chests, within my reach, and I will hand it to you. Leonardo is here too, so you can stand next t
+- 20:13 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3034}}],"say":"Johnny here, morning 1243. Riker, I still hold the carrot for you. Come to my side alone, name yourself, and it is yours. Leonard
+- 20:17 act: {"actions":[],"say":"Riker, I am at the spruce sign at -920,71,-3034, the Stores chests. Come alone to my side and name yourself. Leonardo is here at my side, but he has not named himself for the carr
+- 20:35 act: {"actions":[],"say":"Johnny, morning 1245, at the Stores chests. The carrot is still held. Riker, Tanya or MacDonald: come alone to my side and name yourself."}
+- 20:41 act: {"actions":[],"say":"Tanya, the carrot is yours. Come to my side at -920,71,-3034, alone, and it will be in your hand."}
+- 20:51 act: {"actions":[],"say":"Tanya, I do not see you in my reach yet. Step to my side, and Leonardo and MacDonald, please step back so she stands alone with me. Then I give the carrot."}
+- 20:58 act: {"actions":[{"do":"give","to":"zeoyellow_01","item":"carrot","count":1}],"say":"Tanya, here is the carrot. Eat it, and take care at dusk."}
+- 20:58 act: {"actions":[],"say":"Tanya, the give failed because Leonardo stands beside us. Leonardo, please step away a few blocks. Tanya, come back to my side alone and I will hand it over."}
+- 21:00 act: {"actions":[],"say":"Tanya, Leonardo is still beside me, so the carrot stays with me until he steps off. Leonardo, please move a few blocks away. I will hand it over once you are gone."}
+- 21:09 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3036}}],"say":"Morning 1246. Tanya, I am moving a few blocks off so Leonardo is not beside the toss line. Come to me and I will hand you the car
+- 21:09 act: {"actions":[{"do":"give","to":"ag_zeoyellow_01","item":"carrot","count":1}],"say":"Tanya, the carrot is yours now. Eat it."}
+- 21:09 act: {"actions":[],"say":"Andy's chicken went to Janeway on 1204, for those who knew him. Riker, Hatshepsut: when you name an empty sealed cell, I will offer my plank there."}
+- 21:13 act: {"actions":[],"say":"Riker, Jason: I have no food left, only sticks, dirt and one plank. Holding here in sight. Data, name a checked sealed cell when you see one, and my plank goes there."}
+- 21:29 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3039}},{"do":"open","at":{"x":-922,"y":71,"z":-3040}}],"say":"Chapman, dawn 1247, going to the food chest in daylight with nobody else near. Rik
+- 21:29 act: {"actions":[{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"baked_potato","count":3}]}
+- 21:31 act: {"actions":[],"say":"Chapman, morning 1247, at the Stores food chest. I hold 3 baked potatoes. Jason, Riker, Worf: whoever stands alone in my reach, I will hand one over. I will not walk to Jason alon
+- 21:38 act: {"actions":[],"say":"Riker, come into my reach. Data and Worf, please step off a few blocks so the potato can pass to Riker alone."}
+- 21:40 act: {"actions":[],"say":"Riker, it is dusk and I will not walk in the dark either. I hold here at the food chest with Data and Worf in sight. At morning I will come to you alone for one potato."}
+- 21:48 act: {"actions":[],"say":"Chapman at the chests, dawn 1248, health 20, hunger 19, 3 baked potatoes. No skeleton in my sight now. Riker, if you come alone within my reach, say your name and I will hand you 
+- 21:51 act: {"actions":[],"say":"Picard, I hold 3 baked potatoes at the Stores. If you stand alone within my reach and say your name, I will hand you one now."}
+- 21:54 act: {"actions":[{"do":"give","to":"ag_riker_01","item":"baked_potato","count":1}],"say":"Riker, you are alone in my reach. Here is one potato. Eat it when your hunger allows."}
+- 22:01 act: {"say":"Chapman here at -917,71,-3036, night 1248, health 20, hunger 19. I hold 2 baked potatoes. Picard, when you stand in my reach alone, say your name and I will give you one. I stay still and do n
+- 22:05 act: {"say":"Morning 1249, Chapman at -917,71,-3036, health 20, hunger 19, 2 potatoes. Picard, step into my reach when Riker is not beside me and say your name; I will give you one. Riker, I hear you, noth
+- 22:25 act: {"say":"Chapman, morning 1250, at -917,71,-3036, health 20, hunger 19. Troi, I hold 2 dirt for your shelter; step alone within my reach and say your name and I will hand them over. Picard, same for yo
+- 22:31 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3033}}],"say":"Chapman stepping back 3 blocks from Riker so Data can reach him. I stay in daylight in sight of the chests."}
+- 22:48 act: {"say":"Chapman, dusk 1251, at -918,71,-3033. Troi, Leonardo and Tommy are all in my reach, so I cannot hand the dirt over safely yet. Step away from them alone, say your name, and I will give it."}
+- 23:12 act: {"say":"Chapman, morning 1252, at -918,71,-3033. Lewis, I hold 2 baked potatoes. Name your x,y,z and stand alone in my sight, and I will come with Tommy in daylight."}
+- 23:20 act: {"actions":[{"do":"note","text":"Dusk 1252. Not enclosed. Holding at Stores with Leonardo, Tommy, Troi in reach. No sealed cell yet."}],"say":"Johnny here, dusk 1252. I have no sealed cell. Riker, Dat
+- 23:28 act: {"actions":[],"say":"Johnny, night 1253. Tommy, you are at health 6: I hold 2 baked potatoes. When you stand alone in my reach and say your name, I will give you one. Everyone else, hold still."}
+- 23:32 act: {"actions":[],"say":"Johnny, dawn 1253. Lewis and Zeoyellow, I hold 2 baked potatoes. Whoever of you stands alone within my reach and says your name first gets one. Tommy, your potato stays offered."}
+- 23:35 act: {"actions":[],"say":"Johnny, midday 1253. Zeoyellow, the potato is yours if you step alone into my reach, at about 2 blocks, and say your name. Zack, Troi, Tommy and Leonardo, please stay where you ar
+- 23:46 act: {"actions":[],"say":"Johnny, midday 1254. Zeoyellow and Zack, both low on health: I still hold 2 baked potatoes. Whichever of you steps alone within 2 blocks of me and says his name gets one. Only one
+- 23:49 act: {"actions":[],"say":"Zeoyellow, I am at -918,71,-3033. Come to within 2 blocks of me, away from Zack, and say your name. Then I give you the potato."}
+- 23:56 act: {"actions":[],"say":"Chapman, night 1254. Zeoyellow, I see you coming. Tommy and Leonardo are still in my reach, so I give nothing yet. Stay in sight, hold still, and say your name when you stand here
+- 23:58 act: {"actions":[],"say":"Zeoyellow, I hear you, but Tommy stands 1 block from me and Leonardo 1.8. The give needs you alone in reach, so I cannot hand it over yet. Stay where you are, and I will ask Tommy
+- 00:00 act: {"actions":[],"say":"Tommy, you stand 1 block from me. Please step back 3 blocks west so Zeoyellow is alone in reach. Zeoyellow, when Tommy is clear, I give you the potato."}
+- 00:02 act: {"actions":[],"say":"Tommy, thank you. Please step 3 blocks west now, so you are not in my reach. Then I give Zeoyellow the potato."}
+- 00:03 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3036}}],"say":"Tommy, I am moving to Zeoyellow's side, away from you. Zeoyellow, stay put."}
+- 00:03 act: {"actions":[{"do":"give","to":"ag_zeoyellow_01","item":"baked_potato","count":1}],"say":"Zeoyellow, one baked potato is yours now. Eat it."}
+- 00:04 act: {"actions":[],"say":"The potato did not pass; it fell to the ground near Zeoyellow. Riker and Worf are now in my reach too, so I hold it. Zeoyellow, pick up the potato from the ground when you can. I 
+- 00:08 act: {"actions":[],"say":"Chapman, dusk 1255. Zeoyellow has the potato now, good. I hold my last potato for the next hungry one who stands alone in reach. We hold still in the group until day."}
+- 00:20 act: {"actions":[],"say":"Chapman, dusk 1255. I hold still here, I will not walk in the dark. Riker, I will step clear only with company in daylight. Zack, I have 2 potatoes for you once you stand alone in
+- 00:24 act: {"actions":[],"say":"Chapman, morning 1256, at -917,71,-3037. Zack, I see you at the chests. Riker, Troi, Zeoyellow and Worf are still in my reach, so I will not give yet. Once the others step clear a
+- 00:29 act: {"actions":[{"do":"goto","target":{"x":-913,"y":71,"z":-3033}}],"say":"Chapman, midday 1256. Riker, I am stepping clear now to give you and Troi room. Zeoyellow, I still hold my 2 potatoes for you whe
+- 00:45 act: {"say":"Chapman, midday 1257, at -913,71,-3034, holding still. I have 2 baked_potato. Zack or Zeoyellow: if you stand alone within 2 blocks of me and name yourself, I will give one."}
+- 01:30 act: {"say":"Chapman, midday 1259, at -913,71,-3034 in sight of Worf and Data. Holding still. I have 2 baked potatoes. Zack, Zeoyellow or Lewis: come within 2 blocks alone and name yourself."}
+- 01:38 act: {"say":"Chapman, dusk 1259, at -913,71,-3034, not enclosed, holding still with Worf and Data in sight. Health 20. Worf, Data: I will not walk in the dark. Name a sealed cell and I will come only in da
+- 01:42 act: {"say":"Chapman, morning 1260, at -913,71,-3034, health 20, hunger 19, 2 baked potatoes. Zack, Trini, Tommy: at dawn I can walk in your sight to the stores hall if you name the leg. Zack, come to me a
+- 01:46 act: {"say":"Chapman, midday 1260, at -913,71,-3034. I see Zack, Trini and Tommy with me. I can give only when one of you stands alone in my reach. Trini, Tommy: step back 3 blocks, one of you, and name yo
+- 01:51 act: {"say":"Chapman, dusk 1260, at -913,71,-3034. Zack, Tommy still stand in my reach, so I cannot give yet. Tommy, step back 3 blocks, or Zack alone step 3 blocks off and come back. I hold still."}
+- 01:54 act: {"actions":[{"do":"give","to":"ag_zack_01","item":"baked_potato","count":1}]}
+- 01:54 act: {"say":"Chapman: gave Zack one baked potato, morning 1260. I hold one more for Zeoyellow or Lewis, alone and named. Still holding still."}
+- 02:02 act: {"say":"Chapman here, afternoon 1260 at -912,71,-3034. The last baked potato is for Lewis or Zeoyellow only when that one stands alone in my reach and names himself. Zack, you are already fed. I am ho
+- 02:14 act: {"say":"Chapman, morning 1261, at -912,71,-3034. I agree with Lewis: Tommy is lowest on health, so the last baked potato goes to Tommy first. Tommy, come alone within 2 blocks and name yourself, and I
+- 02:18 act: {"actions":[{"do":"give","to":"ag_tommy_01","item":"baked_potato","count":1}],"say":"Tommy, you are alone in my reach and named by Trini. Here is the last baked potato."}
