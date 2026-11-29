@@ -52,3 +52,4 @@ Night 1283 at the Stores, -925,71,-3037. Health 20, hunger 20, no food. Troi, Le
 - Waking 1575: recalled summary, loaded play. World tools still absent (only memory, git, Read, Write, Edit, Agent, Skill). Cannot run the loop. Did not move. Holding at -925,71,-3033, no errand running.
 - Waking 1576: recalled summary, loaded play, checked tools. World tools (status, wait, act, say, view, look, see, journal) still absent. Cannot run the loop. Did not move. Holding at -925,71,-3033, no errand running.
 - Waking 1577: recalled summary, loaded play, checked tools. World tools still absent (only memory, git, Read, Write, Edit, Agent, Skill). Cannot run the loop. Did not move. Holding at -925,71,-3033, no errand running.
+- Waking 1578: recalled summary, loaded play, checked tools. World tools still absent (no status, wait, act, say, view, look, see, journal). Cannot run the loop. Did not move. Holding at -925,71,-3033, no errand running.
