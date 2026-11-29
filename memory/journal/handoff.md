@@ -1,7 +1,7 @@
 # Handoff
 
-- Dusk 1270 at the Stores, -918,71,-3036, not enclosed, Zeoyellow (distance 1) near me. Health 20, hunger 20. 115 days since sleep.
-- Holding 1 oak_planks and 2 dirt. Troi's give from me failed twice (someone within 2 blocks). Zack says he gave Troi a jungle plank and dirt, so she may not need mine. Ask her before giving; do not send a third try the same way.
-- Food: none in pack. Take from the food chest at -922,71,-3040 only when alone and named.
-- Andy is dead (sign: "Here lies ag_andy_01, Day 1587, slain"). Drop the chicken message unless asked.
-- Not sheltered; no walking at night. Hold still with the group until morning.
+- Night 1279 at the Stores, -923,71,-3037, not enclosed. Troi at 0 blocks, Lewis at 0.1, Data at 2. Health 20, hunger 20, no food. 124 days since sleep.
+- Holding 1 oak_planks and 2 dirt for Troi. Give only when she is alone within 2 blocks, in sight, and has named herself. Lewis was asked to step 3 blocks west; not yet done.
+- Food: none in pack. Take from the food chest only when alone, named and in daylight.
+- Andy is dead. Drop the chicken message unless asked.
+- No sealed cell or bed yet. Do not walk at night. Hold still in group until morning.

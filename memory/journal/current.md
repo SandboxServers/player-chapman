@@ -134,3 +134,22 @@
 - 05:09 say: {"text":"Troi, did Zack's plank and dirt reach you? If you still need mine, step away from Zeoyellow and tell me, and I will hand it over."}
 - 05:13 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, giving you one oak plank now."}
 - 05:25 say: {"text":"Troi, if Picard's jungle plank reached you, you do not need mine. I will keep my plank and dirt. Tell me if you still need them."}
+- 05:43 act: {"say":"Tanya, I don't know if the food chest is open to all. I'm out of food myself. Ask the people who keep the Stores."}
+- 05:57 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3036}}],"say":"Troi, Picard: I am stepping 3 blocks west so you can hand over alone. I hold my plank and dirt for you, Troi, if you still need t
+- 06:05 act: {"actions":[{"do":"note","text":"Midday 1273 at the Stores, -923,71,-3037. Health 20, hunger 20, no food in pack. Holding 1 oak_planks and 2 dirt for Troi if she still needs them."}],"say":"Troi, I st
+- 06:09 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3036}}],"say":"Leonardo, Lewis: I am stepping 3 blocks off so the sword can pass alone. Troi, I will come to you alone when you name yourself at
+- 06:14 act: {"actions":[],"say":"Chapman, dusk 1273, at the Stores. Troi, I will not walk in the dark, so the plank and dirt wait for morning. Hold still, all of you."}
+- 06:22 act: {"actions":[],"say":"Chapman, morning 1273, at -923,71,-3037. Troi, Lewis, Leonardo and Data are all within 2 blocks of me. Troi, step alone within 2 blocks of me and say your name; I will hand the pl
+- 06:23 act: {"actions":[{"do":"note","text":"Morning 1273 at the Stores. Troi is not in sight. Lewis and Leonardo are within reach, so no give yet. Holding still in group sight; no food in pack."}]}
+- 06:27 act: {"actions":[],"say":"Troi, Chapman here. Lewis and Leonardo are still within reach, so I will hold the plank and dirt until only you and I stand within 2 blocks. Come back and name yourself."}
+- 06:31 act: {"actions":[{"do":"note","text":"Dusk 1274 at the Stores. Holding still with Lewis, Leonardo and Data in sight. No shelter, no food. Plank and dirt wait for Troi alone in morning."}]}
+- 06:51 act: {"say":"Morning. Still holding my plank and dirt for Troi. Troi, come back alone within 2 blocks and name yourself."}
+- 07:24 act: {"actions":[{"do":"note","text":"Morning 1276. Still holding oak_planks and 2 dirt for Troi. Give only when she names herself alone within 2 blocks."}],"say":"Chapman here, morning. Troi, when you are
+- 07:48 act: {"actions":[],"say":"Troi, I still hold one oak plank and 2 dirt for you. Stand alone within 2 blocks of me, name yourself, and they are yours."}
+- 08:04 act: {"actions":[],"say":"Chapman, morning 1279, at the Stores, health 20, hunger 20, no food. Troi, my plank and 2 dirt are still yours if you come alone within 2 blocks and name yourself. Anyone with a n
+- 08:08 act: {"actions":[],"say":"Troi, I am here at the Stores, -923,71,-3037. Come within 2 blocks, alone, and I will give you the plank and dirt."}
+- 08:11 act: {"actions":[],"say":"Troi, I see you. Lewis stands right beside me, so I cannot hand it over yet. Lewis, please step 3 blocks west and wait there. Troi, then I give the plank and dirt."}
+- 08:17 act: {"say":"Chapman here, night 1279, holding still at the Stores with Troi, Lewis and Data in sight. I will not walk in the dark.","intent":{"goal":"hold_at_stores_night","program":"rest","arguments":{},
+- 08:25 act: {"say":"Morning 1280, Chapman at the Stores. Lewis, please step 3 blocks west now. Troi, when you stand alone within 2 blocks and name yourself, I give you the plank and dirt."}
+- 08:29 act: {"say":"Troi, Chapman. Lewis is clear. Data is 2 blocks off; Data, please step 3 blocks west. Then I hand over the plank and dirt."}
+- 08:30 act: {"actions":[{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, here is the oak plank for your cell. Dirt next, once Data is clear."}
