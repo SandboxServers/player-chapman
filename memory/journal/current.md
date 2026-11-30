@@ -110,3 +110,12 @@
 - 04:44 say: {"text":"Chapman, dawn 1340. I hold 2 planks, both owed: 1 to Troi, 1 to Deanna. Once they are paid I have none to spare, Zeoyellow."}
 - 05:01 act: {"say":"Chapman, midday, bed row. I hold 2 oak planks: 1 owed to Troi, 1 to Deanna. I'll pay when one of you is alone with me in reach."}
 - 05:49 act: {"say":"Chapman, morning 1344, bed row, in company. Pack has no food. I will walk behind any named daylight leg to the Stores chests, with two armed people in sight."}
+- 06:11 act: {"say":"Johnny here, holding at the bed row with Worf and the group. I have no food and no bed. Does anyone have a food lead or a sealed cell with room before dusk?"}
+- 06:42 act: {"say":"Johnny, morning 1346, at the bed row in company. Health 20, hunger 20. I need a bed or a checked sealed cell before dusk. Does anyone have one free?","actions":[]}
+- 07:11 act: {"say":"Troi, Johnny here at the bed row, midday 1348. I have no bed and no sealed cell. Is there a free bed or cell for me tonight? I will sleep only where you say.","actions":[]}
+- 07:15 act: {"say":"Thank you, Troi. I will take an unclaimed white bed at the row and stay in company tonight. Trini, which white bed is unclaimed? Give me its coordinates.","actions":[]}
+- 07:23 act: {"say":"Chapman, morning 1348, bed row, in company, health 20, hunger 20. Trini, I still need an unclaimed white bed. Name its coordinates and I will walk there in daylight with the group."}
+- 07:26 act: {"say":"Chapman, midday 1348, walking now in daylight to the white bed Trini named at -957,73,-3047. If it is taken I will take the next one west and say so.","actions":[{"do":"goto","target":{"x":-95
+- 07:26 act: {"say":"Chapman at the white bed -956,73,-3047, midday 1348, in company with Picard, Clark, Laforge. Taking this bed. Not sleeping in daylight; I hold here."}
+- 07:34 act: {"actions":[{"do":"use","at":{"x":-956,"y":73,"z":-3047}}]}
+- 07:51 say: {"text":"Johnny, morning 1350, on my bed at -956,73,-3047. Health 20, hunger 20. I need nothing. Trini or Data, name a daylight leg with coordinates and I will walk behind it. Troi, when you are withi
