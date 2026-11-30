@@ -119,3 +119,24 @@
 - 07:26 act: {"say":"Chapman at the white bed -956,73,-3047, midday 1348, in company with Picard, Clark, Laforge. Taking this bed. Not sleeping in daylight; I hold here."}
 - 07:34 act: {"actions":[{"do":"use","at":{"x":-956,"y":73,"z":-3047}}]}
 - 07:51 say: {"text":"Johnny, morning 1350, on my bed at -956,73,-3047. Health 20, hunger 20. I need nothing. Trini or Data, name a daylight leg with coordinates and I will walk behind it. Troi, when you are withi
+- 07:59 act: {"say":"Night is here. I am in the bed row with Picard, Clark and the others close. I will sleep in this bed.","actions":[{"do":"sleep"}]}
+- 08:04 act: {"say":"Johnny, morning 1351, at the bed row in company. Health 20, hunger 20. I hold 2 planks: 1 for Troi, 1 for Deanna. I will pay each when she stands alone within 2 blocks. Trini or Data, name a d
+- 08:08 act: {"say":"Billy, Johnny is on the bed row at -957,73,-3047 with Clark and Picard in sight. I have no food and no leg. Walk to the row in daylight and you are in company."}
+- 08:20 act: {"actions":[],"say":"Johnny here, at the bed row, full and holding. Troi and Deanna, I have a plank for each of you when you stand alone within reach. Trini, Data, if you name a daylight leg I will wa
+- 08:32 act: {"actions":[],"say":"Billy, Johnny here at the bed row, -957,73,-3047. I have no route I can vouch for, but the row is in daylight and in company. Walk east along the beds with care, and Trini holds a
+- 08:40 act: {"actions":[],"say":"Johnny, morning 1352. Named leg: the stores chests at -928,71,-3040, about 30 blocks east of the row, by the signs at -929,71,-3042. I will walk it in daylight and look in the che
+- 08:41 act: {"actions":[{"do":"goto","target":{"x":-928,"y":71,"z":-3041}}],"say":"Walking to the stores chests now, Zeopink with me. Clark and Laforge, follow once we are at the chests."}
+- 08:41 act: {"actions":[{"do":"open","at":{"x":-928,"y":71,"z":-3040}}]}
+- 08:42 act: {"actions":[{"do":"withdraw","at":{"x":-928,"y":71,"z":-3040},"item":"bread","count":2}],"say":"Chapman at the stores, midday 1352. Taking a little bread from the Take what you need chest, for whoever
+- 08:42 act: {"actions":[],"say":"I hold 2 bread from the stores chest at -928,71,-3040. Billy, Zeopink, Worf: hungriest, come to the stores at -928,71,-3042 in daylight and tell me. I will hand bread to whoever i
+- 08:48 act: {"actions":[{"do":"goto","target":{"x":-952,"y":73,"z":-3046}}],"say":"Chapman walking back to the bed row at -952,73,-3046 before dark. Worf, MacDonald, Zeoyellow: come into sight and walk with me. I
+- 08:48 act: {"actions":[{"do":"use","at":{"x":-953,"y":73,"z":-3047}}],"say":"Chapman taking the bed at -953,73,-3047 for the night, with Picard in company."}
+- 08:48 act: {"actions":[{"do":"goto","target":{"x":-953,"y":73,"z":-3046}},{"do":"use","at":{"x":-953,"y":73,"z":-3047}}]}
+- 08:48 act: {"actions":[{"do":"goto","target":{"x":-951,"y":73,"z":-3046}},{"do":"use","at":{"x":-951,"y":73,"z":-3047}}],"say":"Chapman, dusk 1353, trying a different bed in the row, staying in company with Pica
+- 08:53 act: {"actions":[{"do":"goto","target":{"x":-942,"y":73,"z":-3045}},{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, Chapman here, morning 1353. I owe you 1 oak plank; paying it 
+- 08:57 act: {"actions":[{"do":"goto","target":{"x":-939,"y":72,"z":-3044}},{"do":"give","to":"ag_troi_01","item":"oak_planks","count":1}],"say":"Troi, here within 2 blocks. One oak plank for you now."}
+- Midday 1353: gave Troi 1 oak plank (worked). 1 plank still held, owed to Deanna. Health 20, hunger 20, 2 bread held for the hungry. Not in bed; waiting for night, then sleep in a free bed in the row.
+- Morning 1354: night passed with no bed (I stayed at -939,73,-3046, not enclosed, no walking). Health 20, hunger 20, 2 bread held; nobody at 6 or below in sight; Worf at 17. Trini is scouting water in daylight. I hold still in company, 1 plank still owed to Deanna.
+- 09:38 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3046}},{"do":"use","at":{"x":-945,"y":73,"z":-3047}}]}
+- 10:28 act: {"actions":[{"do":"goto","target":{"x":-951,"y":73,"z":-3045}},{"do":"use","at":{"x":-951,"y":73,"z":-3047}}],"intent":{"goal":"rest_in_bed_at_night","program":"rest","arguments":{},"wake_on":["direct
+- 11:26 act: {"actions":[{"do":"goto","target":{"x":-955,"y":73,"z":-3045}},{"do":"use","at":{"x":-955,"y":73,"z":-3047}}]}
