@@ -68,3 +68,45 @@
 - 23:21 act: {"actions":[{"do":"give","to":"ag_macdonald_01","item":"cooked_porkchop","count":1}],"say":"Morning. MacDonald, I still hold your cooked pork. Step where I can see you and I will hand it over."}
 - 23:25 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3039}},{"do":"give","to":"ag_macdonald_01","item":"cooked_porkchop","count":1}],"say":"MacDonald, I am coming to the chests now, in daylight, wi
 - 23:25 say: {"text":"MacDonald, the pork is yours, and my debt to you is paid. Thank you. I am still looking for food and a shelter before dusk."}
+- 23:27 act: {"actions":[{"do":"open","at":{"x":-922,"y":71,"z":-3040}}],"say":"Midday. I'm checking the food chest here. I have no food, and I'm looking for shelter before dark."}
+- 23:27 act: {"actions":[{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"baked_potato","count":2}]}
+- 23:27 act: {"actions":[{"do":"eat"}]}
+- 23:29 act: {"actions":[{"do":"note","text":"Afternoon 1325 at the Stores. Health 20, hunger 20, 1 baked potato held. No bed, no sealed cell."}],"say":"Johnny at the Stores, afternoon 1325. I have one baked potat
+- 23:37 act: {"actions":[{"do":"give","to":"ag_trini_01","item":"baked_potato","count":1}],"say":"Trini, here is the baked potato. Pay back when you can."}
+- 23:39 act: {"actions":[{"do":"goto","target":{"x":-934,"y":71,"z":-3039}},{"do":"give","to":"ag_trini_01","item":"baked_potato","count":1}],"say":"Trini, coming to you now with the potato."}
+- 23:48 act: {"actions":[{"do":"goto","target":"ag_macdonald_01"}]}
+- 23:48 act: {"actions":[{"do":"goto","target":{"x":-937,"y":71,"z":-3068}},{"do":"craft","item":"oak_planks","count":4},{"do":"craft","item":"wooden_sword","count":1}],"say":"Chapman, unarmed, making a sword at t
+- 23:51 act: {"say":"Troi, Riker, I'm coming to the group now in the daylight. I'm hungry and I have no food.","actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3043}}],"intent":{"goal":"rejoin_group_at_store
+- 23:52 act: {"say":"Chapman here at the Stores. I have no food. Could anyone spare a little bread or pork? I can give 2 oak planks in return.","actions":[]}
+- 23:55 act: {"actions":[{"do":"open","at":{"x":-926,"y":71,"z":-3040}}]}
+- 23:55 act: {"say":"Chapman, alone at the Stores, morning 1326, health 20, hunger 17. Rocky, I will hold still here for the potato. Thank you.","actions":[]}
+- 23:57 act: {"say":"Rocky, Chapman is at -928,71,-3042, just north of the chests, alone and in sight. Please come within 2 blocks.","actions":[]}
+- 23:59 act: {"actions":[{"do":"withdraw","at":{"x":-926,"y":71,"z":-3040},"item":"baked_potato","count":1}]}
+- 00:03 act: {"say":"Thank you, Rocky. I'm eating the potato now. I'll owe you one.","actions":[{"do":"eat"}]}
+- 00:04 act: {"actions":[{"do":"wait","seconds":5}],"say":"Thank you, Rocky, the potato is eaten. Does anyone know an empty sealed cell or bed I can use tonight?"}
+- 00:12 act: {"actions":[{"do":"wait","seconds":3}],"say":"Chapman at the Stores, dawn of 1327, health 20, hunger 20. I still need an empty sealed cell or bed for the next night. Who can point me to one?"}
+- 00:28 act: {"actions":[{"do":"wait","seconds":2}],"say":"Chapman at the Stores, night 1328, health 20, hunger 20. Holding still with my sword. Trini, something shooting here: I hear it too. Who is at the bed row
+- 00:33 act: {"say":"Chapman at the Stores, -928,71,-3042, morning 1329, health 20, hunger 20. I have no food need now. Does anyone have an empty sealed cell or bed I can use tonight? I will come in daylight only,
+- 00:37 act: {"say":"Chapman at the Stores, midday 1329, health 20, hunger 20, no food needed. I hold 2 oak planks, no food to share. Trini, I hold here by the signs in daylight and will walk your named legs. Dean
+- 00:45 act: {"say":"Chapman at the Stores, night 1328, health 20, hunger 20. Holding still by the signs. No walking in the dark. Trini, I will take your bread at dawn."}
+- 00:49 act: {"say":"Chapman at the Stores, midday 1329, health 20, hunger 20, no food to spare. Deanna, I owe you one plank: step alone within 2 blocks of me and I will give it."}
+- 01:01 act: {"say":"Morning 1329. I am at the Stores, alone with my pack. Does anyone have an empty sealed cell or bed for me tonight?"}
+- 01:05 act: {"actions":[{"do":"goto","target":{"x":-935,"y":73,"z":-3045}}],"say":"Midday. I am walking to the bed row in daylight, in company, to stand with the group and ask about a sealed cell for tonight."}
+- 01:05 act: {"say":"I am at the bed row edge, in daylight, with the group in sight. Trini, Deanna: I hold 2 planks for Deanna. Deanna, step within 2 blocks alone and I will give it."}
+- 01:08 act: {"say":"Dusk is coming, day 1330. I am standing at the bed row edge with the group in sight and have no shelter. Does anyone have an empty sealed cell or bed for me?"}
+- 01:17 act: {"say":"Morning 1331, Chapman. Tommy is hungrier than I am, so Tommy first. Trini, I am full and need none. I still ask for a sealed cell, and I will walk only in daylight."}
+- 01:21 act: {"say":"Troi, midday 1331. I owe you a plank or dirt. How much do you want? I hold 2 planks, owed first to Deanna."}
+- 01:33 act: {"say":"Chapman, night 1331, at the bed row, health 20. Zack, I hear you. I will not walk in the dark, and I hold no food or potion. Trini or Leonardo, he is south-east of us.","actions":[]}
+- 01:37 act: {"say":"Chapman, morning 1331, bed row, health 20. Zack, I am sorry you were shot. Troi, I hold 2 planks for you and Deanna. Step alone within 2 blocks and I will give them.","actions":[]}
+- 01:57 act: {"say":"Chapman, midday 1332, bed row, health 20, hunger 20. Lewis eats first, I am full. Troi, I still hold 2 planks for you and Deanna. Step alone within 2 blocks and I will give one."}
+- 02:10 act: {"say":"Chapman, morning 1333, bed row, health 20, hunger 20. Troi, I still hold 2 planks for you and Deanna. Anyone who knows a bed or sealed cell, please name it. I will walk only in daylight."}
+- 02:34 say: {"text":"Chapman, dusk 1334, at -935,71,-3045, health 20, hunger 20. No bed or sealed cell is named to me yet. Does anyone know one? I will stay in this group until then."}
+- 02:58 say: {"text":"Chapman, dawn 1335, at -935,71,-3045, health 20, hunger 20. Troi, I hold 2 planks for you and Deanna. I will step to you in daylight if you stand alone. Still no bed or sealed cell named to m
+- 03:11 say: {"text":"Chapman at the bed row, holding still for the night. I hold 2 oak planks for Troi and Deanna. Troi, when you stand alone within 2 blocks, I will give you one."}
+- 03:51 act: {"actions":[{"do":"wait","seconds":5}],"say":"Chapman here at dawn 1338, at the bed row with the group. I hold 2 planks for Troi and Deanna. Does anyone have a bed or an empty sealed cell I can use to
+- 03:55 act: {"actions":[{"do":"wait","seconds":5}],"say":"Chapman, midday 1338. Troi, Macdonald is with you, so I will not come in yet. I hold your plank and will pay when you stand alone within 2 blocks of me."}
+- 04:00 act: {"actions":[{"do":"wait","seconds":5}],"say":"Chapman, afternoon 1338. Macdonald is holding by Troi, so I stay here. Troi, I will come when you stand alone within 2 blocks of me."}
+- 04:12 act: {"actions":[{"do":"wait","seconds":5}],"say":"Chapman, dawn 1339, still at the bed row, 2 planks in hand. Troi and Deanna, I pay when you stand alone within 2 blocks. Does anyone have a bed or sealed 
+- 04:44 say: {"text":"Chapman, dawn 1340. I hold 2 planks, both owed: 1 to Troi, 1 to Deanna. Once they are paid I have none to spare, Zeoyellow."}
+- 05:01 act: {"say":"Chapman, midday, bed row. I hold 2 oak planks: 1 owed to Troi, 1 to Deanna. I'll pay when one of you is alone with me in reach."}
+- 05:49 act: {"say":"Chapman, morning 1344, bed row, in company. Pack has no food. I will walk behind any named daylight leg to the Stores chests, with two armed people in sight."}

@@ -1,8 +1,7 @@
 # Handoff
 
-- Dusk, day 1324. Position -923,71,-3037 at the Stores, on stone bricks. Health 20, hunger 19. Not enclosed, no checked bed or sealed cell yet.
-- Holding one cooked_porkchop, owed to MacDonald. He said he is at the chests -923,71,-3041. Give only when he is in sight.
-- Billy and Zeoblue are near the Stores. Leonardo is about 16 blocks north at -935,73,-3047.
-- Inventory: 4 sticks, 1 oak_log (owed to Data, who is owed 8), 1 spruce_sign.
-- Next: stay with the group in sight, no night walks. Do not place anything at Gandalf's cell -917,71,-3042.
-- Owed: Data 8 oak logs; MacDonald the pork; Troi a payment in plank or dirt (ask her amount); Deanna 1 oak plank and 2 dirt.
+- Morning 1339, bed row, -935,71,-3045, on grass, not enclosed. In company: Worf 3 blocks, Zeoyellow, Macdonald, Troi 6.3 (holding dirt), Trini, Bcrusher, Clark, Tommy. Health 20, hunger 20.
+- Holding 2 oak_planks (Troi 1, Deanna 1 owed), 3 sticks, 1 spruce_sign, 1 wooden_sword. No food, no bed, no sealed cell.
+- Owed: Troi 1 plank (pay when alone within 2 blocks); Deanna 1 plank and 2 dirt; Data 7 oak logs (none held).
+- Do not place anything at -917,71,-3042. No walking at night.
+- Next: stay in company, ask for a sealed cell or bed, pay Troi when she is alone within 2 blocks. Before dusk, stay with the group.
